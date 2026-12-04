@@ -1,4 +1,6 @@
 import WolffQuartic.Exact
+import Mathlib.Analysis.Fourier.AddCircle
+import Mathlib.MeasureTheory.Integral.Prod
 open MeasureTheory
 noncomputable section
 namespace WolffQuartic

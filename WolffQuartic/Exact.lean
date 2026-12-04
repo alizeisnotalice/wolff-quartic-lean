@@ -1,4 +1,7 @@
-import Mathlib
+import Mathlib.Analysis.SpecialFunctions.Sqrt
+import Mathlib.Tactic.NormNum.RealSqrt
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Ring
 
 /-! Exact finite Fourier arithmetic for the translated Wolff profile. -/
 namespace WolffQuartic

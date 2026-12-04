@@ -1,4 +1,8 @@
-import Mathlib
+import Mathlib.Analysis.InnerProductSpace.Continuous
+import Mathlib.Analysis.Complex.Norm
+import Mathlib.Tactic.FunProp
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Positivity
 noncomputable section
 open scoped RealInnerProductSpace
 namespace WolffQuartic

@@ -2,6 +2,7 @@ import WolffQuartic.Localization
 import WolffQuartic.Parity
 import WolffQuartic.Symbol
 import Mathlib.Analysis.Distribution.FourierMultiplier
+import Mathlib.Analysis.Fourier.LpSpace
 
 open Filter MeasureTheory Module Set
 open scoped ContDiff FourierTransform LineDeriv RealInnerProductSpace Topology
