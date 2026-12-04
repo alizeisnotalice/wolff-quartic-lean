@@ -1,0 +1,34 @@
+import WolffQuartic
+
+#print axioms WolffQuartic.numerator_exact
+#print axioms WolffQuartic.strict_negative
+#print axioms WolffQuartic.periodic_integral_negative
+#print axioms WolffQuartic.density_fields
+#print axioms WolffQuartic.profile_matches_sine
+#print axioms WolffQuartic.cubic_of_odd
+#print axioms WolffQuartic.cutoffRoof_cubic
+#print axioms WolffQuartic.quarticSymbol_growth
+#print axioms WolffQuartic.lifted_symbol_contract
+#print axioms WolffQuartic.resonantCutoff_eq_integral_fourth
+#print axioms WolffQuartic.compactWindow_tendsto
+#print axioms WolffQuartic.literal_localization
+#print axioms WolffQuartic.CompactFeedback.eventually_pos_quadraticFeedback
+#print axioms WolffQuartic.exists_compact_fourier_counterexample
+#print axioms WolffQuartic.integrated_variation
+#print axioms WolffQuartic.boundaryLambda_farField
+
+#print axioms WolffQuartic.fourier_poissonKernel
+#print axioms WolffQuartic.boundaryLambda_eq_halfLaplacian
+#print axioms WolffQuartic.boundaryLambda_weighted_square
+#print axioms WolffQuartic.CompactFeedback.mass_cancellation
+#print axioms WolffQuartic.CompactFeedback.physical_Euler
+#print axioms WolffQuartic.tendsto_originalFeedback_quadratic
+#print axioms WolffQuartic.exists_positive_originalFeedback
+#print axioms WolffQuartic.lvv_firstConjecture
+#print axioms WolffQuartic.laplaceX_eq_inverse_multiplier
+#print axioms WolffQuartic.PhysicalVariation.reducedDensity_integral_eq_quarticSymbol_schwartz
+#print axioms WolffQuartic.originalFourth_eq_fourierFourth
+#print axioms WolffQuartic.primaryCubic_eq
+#print axioms WolffQuartic.primaryFourth_eq
+#print axioms WolffQuartic.lvv_secondConjecture
+#print axioms WolffQuartic.lvv_conjectures

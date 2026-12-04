@@ -1,0 +1,11 @@
+Python 3.13.18 SymPy 1.14.0
+absolute-frequency classes; contribution in units of 1/65536
+(0, 0) 6075
+(0, 2) 20/3 - 3*sqrt(5)
+(1, 1) -1088*sqrt(2) - 64 + 128*sqrt(5)/3 + 448*sqrt(10)
+(2, 0) -5996 + 1060*sqrt(5)/3
+(2, 2) -12*sqrt(2) - 4*sqrt(10) + 26/3 + 6*sqrt(5)
+(3, 1) -448*sqrt(10) - 960*sqrt(2) + 384*sqrt(5) + 3392/3
+(4, 0) 73/6 - 8*sqrt(5)
+(4, 2) -25/6
+cubic = 0 ; quartic = -515*sqrt(2)/16384 - sqrt(10)/16384 + 1169/65536 + 775*sqrt(5)/65536

@@ -1,0 +1,156 @@
+\documentclass[11pt]{article}
+\usepackage[margin=28mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,mathtools}
+\usepackage[unicode,hidelinks]{hyperref}
+\hypersetup{pdftitle={Two conjectures on the fourth variation of Wolff boundary entropy},pdfauthor={Haotian Tang, Yibo Peng, Zhihao Zheng}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}\newcommand{\Z}{\mathbb Z}
+\newcommand{\T}{\mathbb T}
+\newcommand{\avg}{\mathop{\rm av}}
+\DeclareMathOperator{\supp}{supp}
+\title{Two conjectures on the fourth variation of Wolff boundary entropy}
+\author{Haotian Tang$^1$, Yibo Peng$^2$, and Zhihao Zheng$^3$\\[5pt]
+\small $^1$School of Mathematical Sciences, Beijing Normal University, Beijing, China\\
+\small (2024 entering cohort)\\
+\small $^2$School of Mathematical Sciences, Beijing Normal University, Beijing, China\\
+\small (2025 entering cohort)\\
+\small $^3$School of Physics and Astronomy, Beijing Normal University, Beijing, China\\
+\small (2026 entering cohort)}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Lewis, Verchota and Vogel posed two questions about the fourth derivative of graph entropy at a half-space. In every ambient dimension at least three, a smooth compact quadratic perturbation gives a nonzero feedback pairing for every nonzero smooth compact initial velocity. There is also a compactly supported, centrally odd initial velocity whose linear graph has vanishing third derivative and strictly negative fourth derivative. The construction uses four pairs of planar Fourier modes and a smooth cutoff in all horizontal variables. The sign follows from an exact calculation in $\mathbb Q(\sqrt2,\sqrt5)$.
+\end{abstract}
+
+\section{The graph functional}
+Write $m=n-1$ and $\varphi(x,\varepsilon)=\varepsilon f(x)+\varepsilon^2\theta(x)$ for real $f,\theta\in C_c^\infty(\R^m)$. On the epigraph of $\varphi$, take the harmonic function $g$ vanishing on the graph with $g(x,t)-t$ bounded. Set
+\[
+ I_{f,\theta}(\varepsilon)=
+ \int_{\partial\{t>\varphi(x,\varepsilon)\}}
+          |\nabla_{x,t}g|\log|\nabla_{x,t}g|\,d\mathcal H^m .
+\]
+The notation $\psi$ in \cite{lvv} stands for $f$. Their $\theta$ multiplies $\varepsilon^2$, so $\partial_\varepsilon^2\varphi(x,0)=2\theta(x)$. Other gradients below are horizontal. Put $I_f=I_{f,0}$ and $Q(f)=I_f^{(4)}(0)/24$. Denote the upward Poisson extension by $P$ and its boundary height derivative by a subscript $t$. In this notation the two conjectures on p.~163 of \cite{lvv} ask the following.
+\begin{enumerate}
+\item For $n\ge3$, if $f\ne0$ and $I_f'''(0)=0$, does some $\theta\in C_c^\infty(\R^m)$ have
+\[
+ L_f(\theta):=\int\bigl[12\theta_t(|\nabla f|^2-f_t^2)
+                          +24(\nabla f\cdot\nabla\theta) f_t\bigr]\ne0?
+\]
+\item Under $I_f'''(0)=0$ and $\theta=0$, must the fourth variation in (3--20) of \cite{lvv} be positive?
+\end{enumerate}
+\begin{theorem}\label{th:feedback}
+If $m\ge2$ and $0\ne f\in C_c^\infty(\R^m)$ is real, some real $\theta\in C_c^\infty(\R^m)$ satisfies $L_f(\theta)>0$.
+\end{theorem}
+\begin{theorem}\label{th:negative}
+For every $m\ge2$ there is a nonzero, centrally odd, real $f\in C_c^\infty(\R^m)$ for which $I_f'''(0)=0$ and $I_f^{(4)}(0)<0$.
+\end{theorem}
+Theorem~\ref{th:feedback} proves Conjecture 1, including its cubic-zero subclass. Theorem~\ref{th:negative} gives a counterexample to Conjecture 2 in each dimension. Both statements concern the graph entropy itself.
+
+\section{The first conjecture}
+On $\R^m$ use $\widehat u(\xi)=\int e^{-ix\cdot\xi}u(x)\,dx$ and inverse measure $(2\pi)^{-m}d\xi$. Let $\Lambda=|D|$ and write $a=\Lambda f$, $S=|\nabla f|^2$. The extension acts by $e^{-t|\xi|}$, hence $f_t=-a$ and $\theta_t=-\Lambda\theta$. Formula (6--4) of \cite{lvv} gives $I_{f,\theta}^{(4)}(0)=I_f^{(4)}(0)-L_f(\theta)$. In particular
+\begin{equation}\label{eq:feed}
+ L_f(\theta)=-12\int (\Lambda\theta)(S-a^2)-24\int (\nabla f\cdot\nabla\theta)a .
+\end{equation}
+
+\begin{proof}[Proof of Theorem~\ref{th:feedback}]
+Choose a smooth radial compact $\phi$ agreeing with $|x|^2/2$ on $|x|\le1$. Set $\theta_R=R^2\phi(\cdot/R)$. By homogeneity, $\Lambda\theta_R(x)=R(\Lambda\phi)(x/R)$. Evenness gives $\nabla\Lambda\phi(0)=0$, and the global Hessian bound follows from $\int |\xi|^3|\widehat\phi(\xi)|\,d\xi<\infty$. Taylor's inequality therefore gives
+\[
+ |\Lambda\theta_R(x)-R\Lambda\phi(0)|\le C_\phi |x|^2/R .
+\]
+Plancherel gives $\int(S-a^2)=0$. The weighted moment $\int |x|^2|S-a^2|$ is finite. Indeed $a$ is bounded by Fourier inversion and, outside twice the support radius of $f$, the kernel formula gives
+$|a(x)|\le c_m\int |f(y)|\,|x-y|^{-m-1}dy=O_f(|x|^{-m-1})$.
+Thus the first integral of \eqref{eq:feed} is $O_f(R^{-1})$.
+
+For sufficiently large $R$, $\nabla\theta_R=x$ on $\supp\nabla f$. Set $E(f)=\int f\Lambda f=(2\pi)^{-m}\int |\xi||\widehat f(\xi)|^2d\xi>0$. The strict sign follows by Plancherel since the multiplier is positive off the single point $0$. For $f_b(x)=f(bx)$, a change of variables gives $E(f_b)=b^{1-m}E(f)$. The map $b\mapsto f_b$ is differentiable in the Schwartz topology near $1$ with derivative $x\cdot\nabla f$ there. The symmetric bilinear form $(u,v)\mapsto\int u\Lambda v$ is continuous on that space by Cauchy--Schwarz on the Fourier side. Differentiating yields $2\int(x\cdot\nabla f)a=(1-m)E(f)$. Consequently
+\[
+ \lim_{R\to\infty} L_f(\theta_R)=12(m-1)E(f)>0 .
+\]
+Every sufficiently large finite $R$ gives an admissible test.
+\end{proof}
+
+\section{The second conjecture}
+For the linear graph, formula (1--2) in \cite{lvv} gives
+\begin{equation}\label{eq:cub}
+ I_f'''(0)=\int a(3S-a^2).
+\end{equation}
+Put $T=\Lambda(fa)+f\Delta f$. At $\theta=0$, (3--5) identifies the second shape field as $g_{\varepsilon\varepsilon}=2P(ff_t)$. Thus the term with its upward derivative in (3--20) has coefficient $12$ after substitution. Formula (6--4), with $P(ff_t)_t=\Lambda(fa)$, reads
+\begin{align*}
+ I_f^{(4)}(0)=\int\bigl[&
+ 12 fS\Delta f+24fa\nabla f\cdot\nabla a +12(S-a^2)\Lambda(fa)\\
+ &+2a^4+12Sa^2+6S^2\bigr].
+\end{align*}
+Integration by parts replaces the second term by $-12(S+f\Delta f)a^2$ under the integral because the vector field $f\nabla f$ is compactly supported. This proves
+\begin{equation}\label{eq:reduced}
+ Q(f)=\int\Bigl[\tfrac12 T(S-a^2)+\tfrac14 S^2+\tfrac1{12}a^4\Bigr].
+\end{equation}
+
+The cubic gives a separate check on the feedback normalization. Let $C(f)$ denote the right side of \eqref{eq:cub}. Its directional derivative is
+\[
+ DC(f)[\theta]=3\int(\Lambda\theta)(S-a^2)
+                 +6\int a\,\nabla f\cdot\nabla\theta=-L_f(\theta)/4 .
+\]
+In the cubic Taylor term $\varepsilon^3 C(f+\varepsilon\theta)/6$, the coefficient of $\varepsilon^4$ is consequently $-L_f(\theta)/24$, in agreement with (6--4).
+
+\subsection{Fourier calculation}
+Let $\T^2=(\R/2\pi\Z)^2$, with normalized Haar measure. Write $\overline Q$ for the mean in \eqref{eq:reduced}, using the periodic multiplier $|k|$ and the character $e^{ik\cdot x}$. Take
+\[
+ h(x,y)=\sin x+\tfrac18(1+\cos 2x)\sin y .
+\]
+Translation by $(\pi/2,\pi/2)$ sends $h$ to
+$c(x,y)=\cos x+(1-\cos2x)\cos y/8$. The four pairs of coefficients of $32c$ at $\pm(1,0),\pm(0,1),\pm(2,1),\pm(2,-1)$ are $16,2,-1,-1$, respectively. All other coefficients vanish. If $c=\sum c_k e^{ik\cdot x}$, put
+\begin{align*}
+ A_p &= \sum_{k+l=p}|k||l|c_kc_l, &
+ S_p &=-\sum_{k+l=p}(k\cdot l)c_kc_l,\\
+ T_p &= \sum_{k+l=p}(|p||l|-|l|^2)c_kc_l .
+\end{align*}
+These are the coefficients of $a^2,S,T$, including the zero mode. The mean is
+$\sum_p [T_p(S_{-p}-A_{-p})/2+S_pS_{-p}/4+A_pA_{-p}/12]$ by orthogonality. The ordered pairs occupy the following coordinatewise absolute frequency classes, with contributions summed over all signs. We write $u=\sqrt2$, $v=\sqrt5$, $w=\sqrt{10}$.
+\[
+\begin{array}{cr@{\qquad}cr}
+\toprule
+ (|p_1|,|p_2|)&65536\,\overline Q\text{ contribution}&
+ (|p_1|,|p_2|)&65536\,\overline Q\text{ contribution}\\
+\midrule
+(0,0)&6075 &(0,2)&20/3-3v\\
+(1,1)&-64-1088u+128v/3+448w &(2,0)&-5996+1060v/3\\
+(2,2)&26/3-12u+6v-4w &(3,1)&3392/3-960u+384v-448w\\
+(4,0)&73/6-8v &(4,2)&-25/6\\
+\bottomrule
+\end{array}
+\]
+The translated phases cancel in each zero-sum product. As an independent check, direct use of the sine coefficients $-i/2,-i/16,-i/32,-i/32$ at $(1,0),(0,1),(2,1),(-2,1)$ and their conjugates at the negatives gives the same table. No triple of input frequencies is resonant, since each has odd coordinate sum. Summing yields
+\begin{equation}\label{eq:sign}
+ \overline Q(h)=\frac{1169+775\sqrt5-2060\sqrt2-4\sqrt{10}}{65536}<-\frac1{4096}.
+\end{equation}
+For the inequality, squaring gives $1000\sqrt2>1414$, $1000\sqrt5<2237$, and $1000\sqrt{10}>3162$. Substitution makes the numerator less than $-16$.
+
+\subsection{Transfer to compact support}
+\begin{lemma}\label{lem:local}
+Let $m\ge2$, let $u$ be any trigonometric polynomial in the first two variables, and let $\chi\in C_c^\infty(\R^m)$ be real. For $u_R(X)=\chi(X/R)u(X_1,X_2)$,
+\[
+ R^{-m} Q(u_R)\longrightarrow \overline Q(u)\int_{\R^m}\chi^4
+\]
+for real $u$.
+\end{lemma}
+\begin{proof}
+For ordered frequencies $(\xi_1,\xi_2,\xi_3,\xi_4)$ with sum zero, define
+\[
+ A_{ij}=|\xi_i||\xi_j|,\quad S_{ij}=-\xi_i\cdot\xi_j,\quad
+ T_{ij}=|\xi_i+\xi_j||\xi_j|-|\xi_j|^2 .
+\]
+The symbol of \eqref{eq:reduced} is $M=T_{12}(S_{34}-A_{34})/2+S_{12}S_{34}/4+A_{12}A_{34}/12$. This follows by applying the product convolution formula to each of the three terms. Fourier inversion gives the integral over $(\R^m)^3$ with prefactor $(2\pi)^{-3m}$ and $\xi_4=-\sum_{j\le3}\xi_j$. The symbol is continuous, including at vanishing individual and pair frequencies, and bounded by $C(1+\sum_{j\le3}|\xi_j|)^4$. These bounds also justify inversion and Fubini for compact smooth inputs by absolute convergence.
+
+Extend each planar frequency by zeros in the remaining coordinates and retain the letter $k$. Each factor in the Fourier integral for $u_R$ contributes $R^m\widehat\chi(R(\xi_j-k_j))$ times its modal coefficient. Change variables $\xi_j=k_j+\eta_j/R$ for $j\le3$. After division by $R^m$, the fourth cutoff factor becomes
+$\widehat\chi(-R\sum_{j=1}^4 k_j-\sum_{j=1}^3\eta_j)$. For $R\ge1$ its absolute value is bounded by $\|\chi\|_1$, and the three remaining Schwartz factors times $(1+\sum |\eta_j|)^4$ give an integrable majorant independent of $R$. The fourth factor tends to zero at every point for a nonresonant tuple. For a resonant tuple the symbol tends to $M(k_1,k_2,k_3,k_4)$ and the limiting integral of the four cutoffs, including $(2\pi)^{-3m}$, equals $\int\chi^4$ by the convolution formula at zero. Dominated convergence and the finite sum give the claim. All new coordinates are integrated over at full scale $R$, so the normalization is $R^{-m}$ in each dimension.
+\end{proof}
+\begin{proof}[Proof of Theorem~\ref{th:negative}]
+Choose a centrally even real $\chi\in C_c^\infty(\R^m)$ equal to one near zero. Then $f_R=\chi(\cdot/R)h$ is compact and smooth, centrally odd, and nonzero since $\partial_1f_R(0)=1$. The radial Poisson kernel commutes with central reflection, so $a_R=\Lambda f_R$ is odd. The gradient of $f_R$ is even, and \eqref{eq:cub} integrates an odd integrable function. Integrability follows from smoothness, compact support of $\nabla f_R$ and the same tail bound on $a_R$ as in Theorem~\ref{th:feedback}. Thus $I_{f_R}'''(0)=0$ at each finite $R$. The cutoff has positive fourth mass. By Lemma~\ref{lem:local} and \eqref{eq:sign}, a sufficiently large finite $R$ has $I^{(4)}_{f_R}(0)=24Q(f_R)<0$.
+\end{proof}
+\begin{thebibliography}{1}
+\bibitem{lvv} J.~L. Lewis, G.~C. Verchota and A.~L. Vogel,
+Wolff snowflakes, \emph{Pacific Journal of Mathematics} \textbf{218} (2005), 139--166.
+\href{https://msp.org/pjm/2005/218-1/pjm-v218-n1-p08-p.pdf}{Publisher's edition}.
+\end{thebibliography}
+\end{document}
