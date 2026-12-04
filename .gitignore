@@ -1,0 +1,9 @@
+/.lake/
+/build/
+/verification-local/
+__pycache__/
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
