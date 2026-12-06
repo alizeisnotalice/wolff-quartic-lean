@@ -1,6 +1,10 @@
 # Two conjectures on the fourth variation of Wolff boundary entropy
 
-Haotian Tang, Yibo Peng, and Zhihao Zheng
+| Author | Affiliation | Entering cohort |
+| --- | --- | --- |
+| Haotian Tang | School of Mathematical Sciences, Beijing Normal University | 2024 |
+| Yibo Peng | School of Mathematical Sciences, Beijing Normal University | 2025 |
+| Zhihao Zheng | School of Physics and Astronomy, Beijing Normal University | 2026 |
 
 For every ambient dimension at least three, a compact smooth quadratic graph displacement gives positive feedback for every nonzero compact smooth initial velocity. For the linear graph there is a compact smooth centrally odd initial velocity with zero cubic variation and strictly negative fourth variation. These conclusions answer the two conjectures on p. 163 of Lewis, Verchota and Vogel. [Original article, §§3 and 6](https://msp.org/pjm/2005/218-1/pjm-v218-n1-p08-p.pdf#page=26)
 
