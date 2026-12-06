@@ -38,7 +38,7 @@ The notation $\psi$ in \cite{lvv} stands for $f$. Their $\theta$ multiplies $\va
  L_f(\theta):=\int\bigl[12\theta_t(|\nabla f|^2-f_t^2)
                           +24(\nabla f\cdot\nabla\theta) f_t\bigr]\ne0?
 \]
-\item Under $I_f'''(0)=0$ and $\theta=0$, must the fourth variation in (3--20) of \cite{lvv} be positive?
+\item For nonzero $f$ with $I_f'''(0)=0$ and $\theta=0$, must the fourth variation in (3--20) of \cite{lvv} be positive?
 \end{enumerate}
 \begin{theorem}\label{th:feedback}
 If $m\ge2$ and $0\ne f\in C_c^\infty(\R^m)$ is real, some real $\theta\in C_c^\infty(\R^m)$ satisfies $L_f(\theta)>0$.
@@ -75,7 +75,7 @@ For the linear graph, formula (1--2) in \cite{lvv} gives
 \begin{equation}\label{eq:cub}
  I_f'''(0)=\int a(3S-a^2).
 \end{equation}
-Put $T=\Lambda(fa)+f\Delta f$. At $\theta=0$, (3--5) identifies the second shape field as $g_{\varepsilon\varepsilon}=2P(ff_t)$. Thus the term with its upward derivative in (3--20) has coefficient $12$ after substitution. Formula (6--4), with $P(ff_t)_t=\Lambda(fa)$, reads
+Put $T=\Lambda(fa)+f\Delta f$. For $\theta=0$, equations (3--5) and (3--6) of \cite{lvv} give the boundary trace and its harmonic extension, $g_{\varepsilon\varepsilon}=2P(ff_t)$. Its upward derivative at the boundary is $2\Lambda(fa)$. Substitution in (3--20) gives
 \begin{align*}
  I_f^{(4)}(0)=\int\bigl[&
  12 fS\Delta f+24fa\nabla f\cdot\nabla a +12(S-a^2)\Lambda(fa)\\
@@ -146,11 +146,11 @@ Extend each planar frequency by zeros in the remaining coordinates and retain th
 $\widehat\chi(-R\sum_{j=1}^4 k_j-\sum_{j=1}^3\eta_j)$. For $R\ge1$ its absolute value is bounded by $\|\chi\|_1$, and the three remaining Schwartz factors times $(1+\sum |\eta_j|)^4$ give an integrable majorant independent of $R$. The fourth factor tends to zero at every point for a nonresonant tuple. For a resonant tuple the symbol tends to $M(k_1,k_2,k_3,k_4)$ and the limiting integral of the four cutoffs, including $(2\pi)^{-3m}$, equals $\int\chi^4$ by the convolution formula at zero. Dominated convergence and the finite sum give the claim. All new coordinates are integrated over at full scale $R$, so the normalization is $R^{-m}$ in each dimension.
 \end{proof}
 \begin{proof}[Proof of Theorem~\ref{th:negative}]
-Choose a centrally even real $\chi\in C_c^\infty(\R^m)$ equal to one near zero. Then $f_R=\chi(\cdot/R)h$ is compact and smooth, centrally odd, and nonzero since $\partial_1f_R(0)=1$. The radial Poisson kernel commutes with central reflection, so $a_R=\Lambda f_R$ is odd. The gradient of $f_R$ is even, and \eqref{eq:cub} integrates an odd integrable function. Integrability follows from smoothness, compact support of $\nabla f_R$ and the same tail bound on $a_R$ as in Theorem~\ref{th:feedback}. Thus $I_{f_R}'''(0)=0$ at each finite $R$. The cutoff has positive fourth mass. By Lemma~\ref{lem:local} and \eqref{eq:sign}, a sufficiently large finite $R$ has $I^{(4)}_{f_R}(0)=24Q(f_R)<0$.
+Choose a centrally even real $\chi\in C_c^\infty(\R^m)$ equal to one near zero. Then $f_R=\chi(\cdot/R)h$ is compact and smooth, centrally odd, and nonzero since $\partial_1f_R(0)=1$. The radial Poisson kernel commutes with central reflection, so $a_R=\Lambda f_R$ is odd. The gradient of $f_R$ is even, and \eqref{eq:cub} integrates an odd integrable function, using the parity argument of \cite[pp.~142--143]{lvv}. Integrability follows from smoothness, compact support of $\nabla f_R$ and the same tail bound on $a_R$ as in Theorem~\ref{th:feedback}. Thus $I_{f_R}'''(0)=0$ at each finite $R$. The cutoff has positive fourth mass. By Lemma~\ref{lem:local} and \eqref{eq:sign}, a sufficiently large finite $R$ has $I^{(4)}_{f_R}(0)=24Q(f_R)<0$.
 \end{proof}
 \begin{thebibliography}{1}
 \bibitem{lvv} J.~L. Lewis, G.~C. Verchota and A.~L. Vogel,
-Wolff snowflakes, \emph{Pacific Journal of Mathematics} \textbf{218} (2005), 139--166.
-\href{https://msp.org/pjm/2005/218-1/pjm-v218-n1-p08-p.pdf}{Publisher's edition}.
+\emph{Wolff snowflakes}, Pacific J. Math. \textbf{218} (2005), no.~1, 139--166.
+\href{https://doi.org/10.2140/pjm.2005.218.139}{doi:10.2140/pjm.2005.218.139}.
 \end{thebibliography}
 \end{document}

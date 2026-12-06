@@ -51,5 +51,3 @@ latexmk -pdf -outdir=build paper/paper-en.tex
 python3 checks/render-correspondence.py > build/correspondence.tex
 latexmk -pdf -outdir=build build/correspondence.tex
 ```
-
-The [pinned Bishop R63 report](https://github.com/alizeisnotalice/Math-Research-2/blob/f8cbc3d2ed6029628e29bc1adc7724d2a08357f9/bishop-icm-harmonic-measure/rounds/063.md) records the starting profile and exact coefficient. This repository provides the compact analytic proofs, minimal independent symbolic computation and Lean verification.
