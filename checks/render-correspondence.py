@@ -11,7 +11,7 @@ def inline_latex(paragraph):
     text = re.sub(r"\*\*(.+?)\*\*", r"\\textbf{\1}", text)
 
     def mono(match):
-        name = match[1].replace("_", r"\_\allowbreak{}").replace(".", r".\allowbreak{}")
+        name = match[1].replace("_", r"\_").replace(".", r".")
         return r"\texttt{" + name + "}"
 
     return re.sub(r"`([^`]+)`", mono, text)
@@ -19,19 +19,21 @@ def inline_latex(paragraph):
 
 title, *paragraphs = source.read_text().strip().split("\n\n")
 title = title.removeprefix("# ")
-print(r"""\documentclass[10pt]{article}
+print(r"""\documentclass[11pt,a4paper]{article}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage[margin=20mm]{geometry}
-\usepackage{microtype}
+\usepackage[margin=24mm]{geometry}
+\usepackage{lmodern,microtype}
 \usepackage[hidelinks]{hyperref}
 \hypersetup{pdftitle={Theorems in the paper and in Lean},
-pdfauthor={Haotian Tang, Yibo Peng, Zhihao Zheng}}
+pdfauthor={Yibo Peng, Haotian Tang, Zhihao Zheng}}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{7pt}
+\setlength{\parskip}{9pt}
+\linespread{1.035}
+\raggedright
 \pagestyle{empty}
 \begin{document}""")
 print(r"{\Large\bfseries " + title + r"}\par")
-print(r"Haotian Tang, Yibo Peng, and Zhihao Zheng\par")
+print(r"{\scshape Yibo Peng, Haotian Tang, and Zhihao Zheng\par}")
 print("\n\n".join(inline_latex(p) for p in paragraphs))
 print(r"\end{document}")

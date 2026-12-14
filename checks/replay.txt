@@ -1,0 +1,3 @@
+lake env leanchecker -v --fresh WolffQuartic.Primary
+replaying WolffQuartic.Primary with --fresh
+exit 0 elapsed seconds 526.34

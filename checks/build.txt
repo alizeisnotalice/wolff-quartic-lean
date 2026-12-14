@@ -1,0 +1,154 @@
+⚠ [4149/4433] Replayed WolffQuartic.Exact
+warning: WolffQuartic/Exact.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Exact.lean: imports `Mathlib.Tactic.NormNum.RealSqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Exact.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Exact.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4150/4433] Ran WolffQuartic.Exact:irArts
+warning: WolffQuartic/Exact.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Exact.lean: imports `Mathlib.Tactic.NormNum.RealSqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Exact.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Exact.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6167/6223] Replayed WolffQuartic.Periodic
+warning: WolffQuartic/Periodic.lean: imports `Mathlib.Analysis.Fourier.AddCircle` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Periodic.lean: imports `Mathlib.MeasureTheory.Integral.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6168/6223] Ran WolffQuartic.Periodic:irArts
+warning: WolffQuartic/Periodic.lean: imports `Mathlib.Analysis.Fourier.AddCircle` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Periodic.lean: imports `Mathlib.MeasureTheory.Integral.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6330/6556] Replayed WolffQuartic.Parity
+warning: WolffQuartic/Parity.lean: imports `Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Parity.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Parity.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Parity.lean: imports `Mathlib.Analysis.InnerProductSpace.PiL2` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Parity.lean: imports `Mathlib.Analysis.Calculus.Deriv.Add` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Parity.lean: imports `Mathlib.Analysis.Calculus.ContDiff.WithLp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Parity.lean: imports `Mathlib.Tactic.Abel` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Parity.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Parity.lean: imports `Mathlib.Tactic.SplitIfs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6331/6556] Ran WolffQuartic.Parity:irArts
+warning: WolffQuartic/Parity.lean: imports `Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Parity.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Parity.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Parity.lean: imports `Mathlib.Analysis.InnerProductSpace.PiL2` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Parity.lean: imports `Mathlib.Analysis.Calculus.Deriv.Add` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Parity.lean: imports `Mathlib.Analysis.Calculus.ContDiff.WithLp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Parity.lean: imports `Mathlib.Tactic.Abel` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Parity.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Parity.lean: imports `Mathlib.Tactic.SplitIfs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [6332/6556] Replayed WolffQuartic.Profile
+info: WolffQuartic/Profile.lean:33:2: Try this:
+  [apply] ring_nf
+
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [6334/6556] Replayed WolffQuartic.PoissonTail
+warning: WolffQuartic/PoissonTail.lean:58:42: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: WolffQuartic/PoissonTail.lean:60:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [6516/6556] Replayed WolffQuartic.CompactFeedback
+warning: WolffQuartic/CompactFeedback.lean: imports `Mathlib.Analysis.Calculus.BumpFunction.InnerProduct` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/CompactFeedback.lean: imports `Mathlib.Analysis.Calculus.Gradient.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/CompactFeedback.lean: imports `Mathlib.Analysis.Distribution.SchwartzSpace.Fourier` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/CompactFeedback.lean: imports `Mathlib.Analysis.Fourier.LpSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/CompactFeedback.lean: imports `Mathlib.Analysis.SpecialFunctions.JapaneseBracket` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/CompactFeedback.lean: imports `Mathlib.MeasureTheory.Integral.DominatedConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/CompactFeedback.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/CompactFeedback.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/CompactFeedback.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6517/6556] Ran WolffQuartic.CompactFeedback:irArts
+warning: WolffQuartic/CompactFeedback.lean: imports `Mathlib.Analysis.Calculus.BumpFunction.InnerProduct` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/CompactFeedback.lean: imports `Mathlib.Analysis.Calculus.Gradient.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/CompactFeedback.lean: imports `Mathlib.Analysis.Distribution.SchwartzSpace.Fourier` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/CompactFeedback.lean: imports `Mathlib.Analysis.Fourier.LpSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/CompactFeedback.lean: imports `Mathlib.Analysis.SpecialFunctions.JapaneseBracket` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/CompactFeedback.lean: imports `Mathlib.MeasureTheory.Integral.DominatedConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/CompactFeedback.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/CompactFeedback.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/CompactFeedback.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6522/6556] Replayed WolffQuartic.Localization
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Analysis.Calculus.BumpFunction.InnerProduct` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Analysis.Distribution.SchwartzSpace.Fourier` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.MeasureTheory.Integral.DominatedConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.MeasureTheory.Measure.Haar.NormedSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Tactic.Abel` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Tactic.FunProp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Tactic.GCongr` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Tactic.SplitIfs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6523/6556] Ran WolffQuartic.Localization:irArts
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Analysis.Calculus.BumpFunction.InnerProduct` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Analysis.Distribution.SchwartzSpace.Fourier` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.MeasureTheory.Integral.DominatedConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.MeasureTheory.Measure.Haar.NormedSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Tactic.Abel` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Tactic.FunProp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Tactic.GCongr` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Localization.lean: imports `Mathlib.Tactic.SplitIfs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6524/6556] Replayed WolffQuartic.Symbol
+warning: WolffQuartic/Symbol.lean: imports `Mathlib.Analysis.InnerProductSpace.Continuous` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Symbol.lean: imports `Mathlib.Analysis.Complex.Norm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Symbol.lean: imports `Mathlib.Tactic.FunProp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Symbol.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Symbol.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Symbol.lean:27:8: automatically included section variable(s) unused in theorem `_private.WolffQuartic.Symbol.0.WolffQuartic.boundA`:
+  [InnerProductSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: WolffQuartic/Symbol.lean:37:8: automatically included section variable(s) unused in theorem `_private.WolffQuartic.Symbol.0.WolffQuartic.boundT`:
+  [InnerProductSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InnerProductSpace ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6525/6556] Ran WolffQuartic.Symbol:irArts
+warning: WolffQuartic/Symbol.lean: imports `Mathlib.Analysis.InnerProductSpace.Continuous` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Symbol.lean: imports `Mathlib.Analysis.Complex.Norm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Symbol.lean: imports `Mathlib.Tactic.FunProp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Symbol.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Symbol.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6528/6556] Replayed WolffQuartic.PhysicalVariation
+warning: WolffQuartic/PhysicalVariation.lean: imports `Mathlib.Analysis.Distribution.FourierMultiplier` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/PhysicalVariation.lean: imports `Mathlib.Analysis.Fourier.LpSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6529/6556] Ran WolffQuartic.PhysicalVariation:irArts
+warning: WolffQuartic/PhysicalVariation.lean: imports `Mathlib.Analysis.Distribution.FourierMultiplier` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/PhysicalVariation.lean: imports `Mathlib.Analysis.Fourier.LpSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6532/6556] Replayed WolffQuartic.PoissonMultiplier
+warning: WolffQuartic/PoissonMultiplier.lean: imports `Mathlib.Analysis.Fourier.Convolution` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6533/6556] Ran WolffQuartic.PoissonMultiplier:irArts
+warning: WolffQuartic/PoissonMultiplier.lean: imports `Mathlib.Analysis.Fourier.Convolution` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6546/6556] Replayed WolffQuartic.Variation
+warning: WolffQuartic/Variation.lean: imports `Mathlib.Analysis.Calculus.Gradient.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Variation.lean: imports `Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Variation.lean:28:8: Try this: intro _ _
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+⚠ [6547/6556] Ran WolffQuartic.Variation:irArts
+warning: WolffQuartic/Variation.lean: imports `Mathlib.Analysis.Calculus.Gradient.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WolffQuartic/Variation.lean: imports `Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6548/6556] Replayed WolffQuartic.Laplacian
+warning: WolffQuartic/Laplacian.lean: imports `Mathlib.Analysis.Distribution.FourierMultiplier` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6549/6556] Ran WolffQuartic.Laplacian:irArts
+warning: WolffQuartic/Laplacian.lean: imports `Mathlib.Analysis.Distribution.FourierMultiplier` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [6552/6556] Built WolffQuartic.Primary (32s)
+✔ [6554/6556] Built WolffQuartic (32s)
+Build completed successfully (6556 jobs).

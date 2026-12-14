@@ -381,17 +381,15 @@ theorem inverseFourier_re_eq_cosineTransform {g : E → ℂ} (hg : Integrable g)
     cosine_phase_identity ⟪ξ, x⟫ (g ξ)
 
 set_option maxHeartbeats 800000 in
-/-- The cutoff multiplier has a cosine representation with an integrable
-absolute second moment. -/
-theorem quadraticTest_multiplier_cosine :
+/-- The multiplier of any smooth compact even profile has a cosine
+representation with integrable absolute second moment. -/
+theorem even_multiplier_cosine {φ : E → ℝ} (hs : ContDiff ℝ ∞ φ)
+    (hc : HasCompactSupport φ) (he : Function.Even φ) :
     ∃ g : E → ℝ, Integrable g ∧ Integrable (fun ξ => ‖ξ‖ ^ 2 * ‖g ξ‖) ∧
-      ∀ x : E, halfLaplacian (quadraticTest 1) x = cosineTransform volume g x := by
-  let q := fun x : E => (quadraticTest 1 x : ℂ)
-  have hq_smooth : ContDiff ℝ ∞ q := by
-    have hq : ContDiff ℝ ∞ (quadraticTest (E := E) 1) := quadraticTest_smooth 1
-    exact (Complex.ofRealCLM.contDiff (n := ∞)).comp hq
-  have hq_compact : HasCompactSupport q :=
-    (quadraticTest_hasCompactSupport (E := E) zero_lt_one).comp_left (g := Complex.ofReal) (by simp)
+      ∀ x : E, halfLaplacian φ x = cosineTransform volume g x := by
+  let q := fun x : E => (φ x : ℂ)
+  have hq_smooth : ContDiff ℝ ∞ q := (Complex.ofRealCLM.contDiff (n := ∞)).comp hs
+  have hq_compact : HasCompactSupport q := hc.comp_left (g := Complex.ofReal) (by simp)
   let Q := hq_compact.toSchwartzMap hq_smooth
   let g (ξ : E) := (2 * Real.pi * ‖ξ‖ : ℝ) • (𝓕 q) ξ
   have hQ (ξ : E) : (𝓕 Q) ξ = (𝓕 q) ξ := rfl
@@ -417,20 +415,27 @@ theorem quadraticTest_multiplier_cosine :
     intro ξ
     have heq : q ∘ (LinearIsometryEquiv.neg ℝ (E := E)) = q := by
       funext ξ
-      change (quadraticTest 1 (-ξ) : ℂ) = (quadraticTest 1 ξ : ℂ)
-      exact congrArg Complex.ofReal (quadraticTest_even 1 ξ)
+      change (φ (-ξ) : ℂ) = (φ ξ : ℂ)
+      exact congrArg Complex.ofReal (he ξ)
     dsimp [g]
     rw [norm_neg]
     have hFourier := Real.fourier_comp_linearIsometry (LinearIsometryEquiv.neg ℝ (E := E)) q ξ
     rw [heq] at hFourier
     change 𝓕 q ξ = 𝓕 q (-ξ) at hFourier
     rw [← hFourier]
-  have hreal (x : E) : halfLaplacian (quadraticTest 1) x =
+  have hreal (x : E) : halfLaplacian φ x =
       cosineTransform volume (fun ξ => (g ξ).re) x := inverseFourier_re_eq_cosineTransform hg heven x
   have hgre : Integrable (fun ξ => (g ξ).re) :=
     hg.norm.mono' ((Complex.continuous_re.comp hg_cont).aestronglyMeasurable)
       (Eventually.of_forall fun ξ => Complex.abs_re_le_norm _)
   exact ⟨_, hgre, hgp, hreal⟩
+
+/-- Specialization to the explicit cutoff used for the existence theorem. -/
+theorem quadraticTest_multiplier_cosine :
+    ∃ g : E → ℝ, Integrable g ∧ Integrable (fun ξ => ‖ξ‖ ^ 2 * ‖g ξ‖) ∧
+      ∀ x : E, halfLaplacian (quadraticTest 1) x = cosineTransform volume g x :=
+  even_multiplier_cosine (quadraticTest_smooth 1) (quadraticTest_hasCompactSupport zero_lt_one)
+    (quadraticTest_even 1)
 
 theorem quadraticTest_multiplier_bound :
     ∃ C : ℝ, ∀ x : E,

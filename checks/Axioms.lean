@@ -28,6 +28,14 @@ import WolffQuartic
 #print axioms WolffQuartic.laplaceX_eq_inverse_multiplier
 #print axioms WolffQuartic.PhysicalVariation.reducedDensity_integral_eq_quarticSymbol_schwartz
 #print axioms WolffQuartic.originalFourth_eq_fourierFourth
+#print axioms WolffQuartic.hasDerivWithinAt_upwardTrace
+#print axioms WolffQuartic.primaryCubic_integrable
+#print axioms WolffQuartic.lvv_secondConjecture_integrable
+#print axioms WolffQuartic.CompactFeedback.even_multiplier_cosine
+#print axioms WolffQuartic.scaledTest_smooth
+#print axioms WolffQuartic.scaledTest_compact
+#print axioms WolffQuartic.tendsto_originalFeedback_radial
+#print axioms WolffQuartic.radialFeedback_limit_pos
 #print axioms WolffQuartic.primaryCubic_eq
 #print axioms WolffQuartic.primaryFourth_eq
 #print axioms WolffQuartic.lvv_secondConjecture

@@ -1,0 +1,18 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+@lvv_conjectures : ∀ {m : ℕ},
+  2 ≤ m →
+    (∀ (f : Plane m → ℝ),
+        f ≠ 0 →
+          HasCompactSupport f →
+            ContDiff ℝ ∞ f →
+              primaryCubic f = 0 → ∃ θ, HasCompactSupport θ ∧ ContDiff ℝ ∞ θ ∧ originalFeedback f θ ≠ 0) ∧
+      ∃ f, f ≠ 0 ∧ HasCompactSupport f ∧ ContDiff ℝ ∞ f ∧ Function.Odd f ∧ primaryCubic f = 0 ∧ primaryFourth f < 0
+audited WolffQuartic.exists_positive_originalFeedback; transitive axioms: [propext, Classical.choice, Quot.sound]
+audited WolffQuartic.tendsto_originalFeedback_quadratic; transitive axioms: [propext, Classical.choice, Quot.sound]
+audited WolffQuartic.lvv_secondConjecture; transitive axioms: [propext, Classical.choice, Quot.sound]
+audited WolffQuartic.strict_negative; transitive axioms: [propext, Classical.choice, Quot.sound]
+audited WolffQuartic.lvv_conjectures; transitive axioms: [propext, Classical.choice, Quot.sound]
+audited WolffQuartic.radialFeedback_limit_pos; transitive axioms: [propext, Classical.choice, Quot.sound]
+audited WolffQuartic.hasDerivWithinAt_upwardTrace; transitive axioms: [propext, Classical.choice, Quot.sound]
+audited WolffQuartic.primaryCubic_integrable; transitive axioms: [propext, Classical.choice, Quot.sound]
+audited WolffQuartic.lvv_secondConjecture_integrable; transitive axioms: [propext, Classical.choice, Quot.sound]

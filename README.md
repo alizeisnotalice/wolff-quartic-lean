@@ -1,53 +1,72 @@
-# Two conjectures on the fourth variation of Wolff boundary entropy
+# The sign of the fourth variation of Wolff's boundary entropy
 
-| Author | Affiliation | Entering cohort |
-| --- | --- | --- |
-| Haotian Tang | School of Mathematical Sciences, Beijing Normal University | 2024 |
-| Yibo Peng | School of Mathematical Sciences, Beijing Normal University | 2025 |
-| Zhihao Zheng | School of Physics and Astronomy, Beijing Normal University | 2026 |
+| Author | Affiliation |
+| --- | --- |
+| Yibo Peng | School of Mathematical Sciences, Beijing Normal University, Beijing, China |
+| Haotian Tang | School of Mathematical Sciences, Beijing Normal University, Beijing, China |
+| Zhihao Zheng | School of Physics and Astronomy, Beijing Normal University, Beijing, China |
 
-For every ambient dimension at least three, a compact smooth quadratic graph displacement gives positive feedback for every nonzero compact smooth initial velocity. For the linear graph there is a compact smooth centrally odd initial velocity with zero cubic variation and strictly negative fourth variation. These conclusions answer the two conjectures on p. 163 of Lewis, Verchota and Vogel. [Original article, §§3 and 6](https://msp.org/pjm/2005/218-1/pjm-v218-n1-p08-p.pdf#page=26)
+[Version 1.0.0](https://github.com/alizeisnotalice/wolff-quartic-lean/tree/v1.0.0) contains the four-page preprint, the Lean 4 proofs of the two integral statements and the verification records. The arXiv source package carries the same proof files under `anc/`. Run the commands below from the directory containing `lean-toolchain`.
 
-Read the [four-page paper](paper/paper-en.pdf), [LaTeX source](paper/paper-en.tex), and [one-page theorem correspondence](paper/FORMALIZATION.pdf). The [text correspondence](paper/FORMALIZATION.md) and [verification record](checks/VERIFICATION.md) give declaration names, mathematical scope and commands.
+- [Four-page paper](https://github.com/alizeisnotalice/wolff-quartic-lean/blob/v1.0.0/paper/paper-en.pdf) and [LaTeX source](https://github.com/alizeisnotalice/wolff-quartic-lean/blob/v1.0.0/paper/paper-en.tex)
+- [Theorem correspondence](https://github.com/alizeisnotalice/wolff-quartic-lean/blob/v1.0.0/paper/FORMALIZATION.pdf) and [text version](paper/FORMALIZATION.md)
+- [Verification record](checks/VERIFICATION.md), [axiom output](checks/axioms.txt) and [statement checks](checks/paper-check.txt)
+
+For every ambient dimension at least three, Theorem 1 constructs a smooth compactly supported odd velocity with zero cubic and strictly negative fourth variation. Theorem 2 proves the positive limit for every admissible radial cutoff and every nonzero smooth compactly supported velocity. This disproves Conjecture 2 and proves Conjecture 1 of [Lewis, Verchota and Vogel, p. 163](https://msp.org/pjm/2005/218-1/pjm-v218-n1-p08-p.pdf#page=27).
 
 ## Lean verification
 
-Install the Lean toolchain recorded in `lean-toolchain`. From the repository root, run
+With the toolchain specified in `lean-toolchain`, run these commands from the project root. The first command obtains the dependency cache. The fresh replay checks the target and its imported environment.
 
 ```sh
 lake exe cache get
 lake build
 lake env lean checks/Axioms.lean
-lake env leanchecker WolffQuartic.Primary
+lake env lean checks/Table.lean
+sh checks/run_theorem_audit.sh checks/PaperCheck.lean
+lake env leanchecker -v --fresh WolffQuartic.Primary
 ```
 
-The Lake manifest pins Mathlib and its dependencies. The default build imports the entire proof through `WolffQuartic`. The two conclusions and their joint statement can be inspected directly.
+The declarations for the two theorems can be inspected in this order.
 
 ```lean
 import WolffQuartic
-
-#check WolffQuartic.lvv_firstConjecture
-#check WolffQuartic.lvv_secondConjecture
-#print WolffQuartic.lvv_conjectures
+#check WolffQuartic.lvv_secondConjecture_integrable
+#check WolffQuartic.radialFeedback_limit_pos
+#check WolffQuartic.exists_positive_originalFeedback
+#check WolffQuartic.lvv_conjectures
 ```
 
-To import only the finite radical certificate, use `import WolffQuartic.Exact` and inspect `WolffQuartic.quartic_closed_form` and `WolffQuartic.strict_negative`. The compact counterexample uses the literal upward boundary derivative of the Poisson convolution. The correspondence with derivatives of moving-domain entropy invokes the published shape-differentiation formulas of Lewis, Verchota and Vogel.
+The Lean proofs start with the upward derivative of the Poisson convolution and the boundary integrals. The paper uses the published formulas for shape derivatives and the criterion for snowflake dimensions. The check in [Table.lean](checks/Table.lean) verifies the eight rows in Section 2 and evaluates the contribution with one modulated mode.
 
-## Arithmetic and typesetting
+## Exact arithmetic
 
-The exact symbolic cross-check needs Python and SymPy. From the repository root,
+With Python and SymPy, run the following from the project root.
 
 ```sh
 python3 checks/modes.py
+python3 checks/blocks.py
+python3 checks/motivation.py
 ```
 
-The expected symbolic rows, including zero frequency, are in [modes.txt](checks/modes.txt). The Lean proof computes its own table using integer arithmetic.
+The corresponding output files are [modes.txt](checks/modes.txt), [blocks.txt](checks/blocks.txt) and [motivation.txt](checks/motivation.txt). The first script uses sine coefficients, the second uses translated integer weights, and the third checks the comparison profiles and algebra. The Lean proof verifies the finite radical comparison independently.
 
-With TeX Live and Latexmk installed, the following commands generate both PDFs in a build directory.
+## Typesetting
+
+The article has its own bibliography and builds with pdfLaTeX. To regenerate both PDFs from the full GitHub repository, run
 
 ```sh
 mkdir -p build
-latexmk -pdf -outdir=build paper/paper-en.tex
+latexmk -norc -pdf -outdir=build paper/paper-en.tex
 python3 checks/render-correspondence.py > build/correspondence.tex
-latexmk -pdf -outdir=build build/correspondence.tex
+latexmk -norc -pdf -outdir=build build/correspondence.tex
+```
+
+## Checking the proof archive
+
+The SHA-256 digest of `SHA256SUMS.txt` starts with the identifier printed on page 4. This manifest covers every other file in the ancillary project, including the documentation and verification records. The same commands work in the GitHub checkout and in the extracted `anc/` directory.
+
+```sh
+shasum -a 256 SHA256SUMS.txt
+shasum -a 256 -c SHA256SUMS.txt
 ```

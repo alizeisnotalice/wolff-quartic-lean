@@ -1,0 +1,10 @@
+sin(x)+beta sin(y)
+mean T(S-A), S^2, A^2 = [-beta**4/4 - sqrt(2)*beta**2 + beta**2 - 1/4, 3*beta**4/8 + beta**2/2 + 3/8, 3*beta**4/8 + 3*beta**2/2 + 3/8]
+mean q = -sqrt(2)*beta**2/2 + 3*beta**2/4
+one-variable product rule and reduction to Re((b+ia)^4)/12 checked
+one-variable example = 0
+directional derivative identity checked
+Ordered linear resonances 48
+Coefficient of s in Q_per(h_s) -3/256 - 3*sqrt(2)/512 + 3*sqrt(10)/512
+Coefficient of sqrt(2) in 65536 times the mean of T(S-A)/2 at s=1 -2060
+Dilation derivative identity checked

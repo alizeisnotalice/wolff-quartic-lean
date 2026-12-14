@@ -1,8 +1,8 @@
-import WolffQuartic.FirstConjecture
+import WolffQuartic.RadialFeedback
 import WolffQuartic.SecondConjecture
 
 open MeasureTheory Set
-open scoped ContDiff Gradient RealInnerProductSpace
+open scoped ContDiff Gradient RealInnerProductSpace FourierTransform SchwartzMap
 noncomputable section
 namespace WolffQuartic
 
@@ -27,6 +27,63 @@ private theorem upwardTrace_neg {m} (f : Plane m → ℝ) :
 /-- The integral in LVV (1-2), with the upward Poisson derivative. -/
 def primaryCubic {m} (f : Plane m → ℝ) : ℝ :=
   ∫ x, (upwardTrace f x)^3 - 3*‖∇ f x‖^2 * upwardTrace f x
+
+set_option maxHeartbeats 800000 in
+/-- The Poisson trace is a genuine derivative from the upper half-space,
+including at boundary points inside the support of the datum. -/
+theorem hasDerivWithinAt_upwardTrace {m : ℕ} {f : Plane m → ℝ}
+    (hf : ContDiff ℝ ∞ f) (hc : HasCompactSupport f) (x : Plane m) :
+    HasDerivWithinAt (fun t => extension f t x) (upwardTrace f x) (Ici 0) 0 := by
+  let q (x : Plane m) : ℂ := f x
+  let Q := (hc.comp_left (g := Complex.ofReal) (by simp)).toSchwartzMap
+    ((Complex.ofRealCLM.contDiff (n := ∞)).comp hf)
+  let F : Plane m → ℂ := 𝓕 q
+  let a (ξ : Plane m) := 2 * Real.pi * ‖ξ‖
+  have hF : Integrable F := (𝓕 Q).integrable
+  have hMoment : Integrable (fun ξ => a ξ * ‖F ξ‖) := by
+    have h := ((𝓕 Q).integrable_pow_mul volume 1).const_mul (2 * Real.pi)
+    have hQ (ξ : Plane m) : (𝓕 Q) ξ = F ξ := rfl
+    simpa only [a, pow_one, mul_assoc, hQ] using h
+  have he : ∀ t ∈ Ici (0 : ℝ), extension f t x = PhysicalVariation.spectralPoisson F t x :=
+    fun t ht => extension_eq_spectralPoisson_of_integrable_fourier (f := f) (t := t) hf.continuous hc hF ht x
+  have hd := (PhysicalVariation.spectralPoisson_hasDerivWithinAt F hF hMoment x).congr_of_mem he
+    (by simp)
+  exact hd.differentiableWithinAt.hasDerivWithinAt
+
+set_option maxHeartbeats 800000 in
+/-- Absolute integrability of the cubic density, independently of the parity
+argument used to prove that its integral vanishes for the odd example. -/
+theorem primaryCubic_integrable {m : ℕ} {f : Plane m → ℝ}
+    (hf : ContDiff ℝ ∞ f) (hc : HasCompactSupport f) :
+    Integrable (fun x => (upwardTrace f x)^3 - 3 * ‖∇ f x‖^2 * upwardTrace f x) := by
+  have ha := (boundaryLambda_smooth_compact hf hc).continuous
+  obtain ⟨C, hC⟩ := boundaryLambda_global_decay hf.continuous hc ha
+  have hd : (Module.finrank ℝ (Plane m) : ℝ) < ((m + 1 : ℕ) : ℝ) := by
+    simp [Plane]
+  have hi : Integrable (boundaryLambda f) :=
+    ((integrable_one_add_norm (μ := (volume : Measure (Plane m))) hd).const_mul C).mono'
+      ha.aestronglyMeasurable (ae_of_all _ hC)
+  have hC₀ : 0 ≤ C := by
+    have h := hC 0
+    simp only [norm_zero, add_zero, Real.one_rpow, mul_one] at h
+    exact (norm_nonneg _).trans h
+  have hb : ∀ᵐ x ∂volume, ‖boundaryLambda f x‖ ≤ C := by
+    filter_upwards with x
+    exact (hC x).trans (mul_le_of_le_one_right hC₀
+      (Real.rpow_le_one_of_one_le_of_nonpos (by linarith [norm_nonneg x])
+        (neg_nonpos.mpr (by positivity))))
+  have hcube := (hi.mul_bdd ha.aestronglyMeasurable hb).mul_bdd ha.aestronglyMeasurable hb
+  have hcs : HasCompactSupport (fun x => ‖fderiv ℝ f x‖ ^ 2) :=
+    (hc.fderiv ℝ).comp_left (g := fun D : Plane m →L[ℝ] ℝ => ‖D‖ ^ 2) (by simp)
+  have hS : Integrable (fun x => ‖fderiv ℝ f x‖ ^ 2) :=
+    ((hf.continuous_fderiv (by simp)).norm.pow 2).integrable_of_hasCompactSupport hcs
+  simp_rw [upwardTrace_eq_neg, Pi.neg_apply, ← CompactFeedback.norm_fderiv_eq_norm_gradient]
+  have hbn : ∀ᵐ x ∂volume, ‖-boundaryLambda f x‖ ≤ C := by simpa only [norm_neg] using hb
+  have hcubem : Integrable (fun x => (-boundaryLambda f x)^3) := by
+    have h3 (y : ℝ) : (-y)^3 = -(y * y * y) := by ring
+    simp_rw [h3]
+    exact hcube.neg
+  exact hcubem.sub ((hS.const_mul 3).mul_bdd ha.neg.aestronglyMeasurable hbn)
 
 theorem primaryCubic_eq {m} (f : Plane m → ℝ) : primaryCubic f = lvvCubic f := by
   unfold primaryCubic lvvCubic
@@ -78,6 +135,16 @@ theorem lvv_secondConjecture {m : ℕ} (hm : 2 ≤ m) :
     ∃ f : Plane m → ℝ, f ≠ 0 ∧ HasCompactSupport f ∧ ContDiff ℝ ∞ f ∧ Function.Odd f ∧
       primaryCubic f = 0 ∧ primaryFourth f < 0 := by
   simpa only [primaryCubic_eq,primaryFourth_eq] using secondConjecture_counterexample m hm
+
+/-- The same witness with integrability and pointwise differentiability explicit. -/
+theorem lvv_secondConjecture_integrable {m : ℕ} (hm : 2 ≤ m) :
+    ∃ f : Plane m → ℝ, f ≠ 0 ∧ HasCompactSupport f ∧ ContDiff ℝ ∞ f ∧ Function.Odd f ∧
+      (∀ x, HasDerivWithinAt (fun t => extension f t x) (upwardTrace f x) (Ici 0) 0) ∧
+      Integrable (fun x => (upwardTrace f x)^3 - 3 * ‖∇ f x‖^2 * upwardTrace f x) ∧
+      primaryCubic f = 0 ∧ primaryFourth f < 0 := by
+  obtain ⟨f, hn, hc, hf, ho, h3, h4⟩ := lvv_secondConjecture hm
+  exact ⟨f, hn, hc, hf, ho, hasDerivWithinAt_upwardTrace hf hc, primaryCubic_integrable hf hc,
+    h3, h4⟩
 
 /-- Both conjectures using their original one-sided upper-half-space traces. -/
 theorem lvv_conjectures {m : ℕ} (hm : 2 ≤ m) :

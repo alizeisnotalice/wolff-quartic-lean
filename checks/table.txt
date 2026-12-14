@@ -1,0 +1,9 @@
+'WolffQuartic.PaperTable.cover_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolffQuartic.PaperTable.table_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolffQuartic.PaperTable.table_total' depends on axioms: [propext]
+'WolffQuartic.PaperTable.sqrt_two_by_row' does not depend on any axioms
+'WolffQuartic.PaperTable.linear_exact' depends on axioms: [propext]
+'WolffQuartic.PaperTable.linear_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolffQuartic.PaperTable.linear_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolffQuartic.quartic_closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolffQuartic.strict_negative' depends on axioms: [propext, Classical.choice, Quot.sound]

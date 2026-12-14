@@ -1,0 +1,2 @@
+replaying Table with --fresh
+exit 0
